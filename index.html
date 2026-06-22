@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOPE by Fatima — Gulf Elegance, Moroccan Craftsmanship</title>
+  <meta name="description" content="HOPE by Fatima is a luxury modest fashion brand inspired by Gulf elegance and elevated through Moroccan craftsmanship. Timeless femininity, intentional design." />
+  <meta property="og:title" content="HOPE by Fatima" />
+  <meta property="og:description" content="Wear Hope. A celebration of Gulf elegance, Moroccan craftsmanship, and timeless femininity." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       ANNOUNCEMENT BAR
+  ══════════════════════════════════════════ -->
+  <div class="announcement-bar" role="region" aria-label="Announcement">
+    <p>Complimentary shipping on orders over 500 AED &nbsp;·&nbsp; New Collection Available Now</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       HEADER / NAVIGATION
+  ══════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary navigation">
+
+      <!-- Left nav links -->
+      <ul class="nav-links nav-links--left" role="list">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="about.html">Our Story</a></li>
+      </ul>
+
+      <!-- Logo (center) -->
+      <a href="index.html" class="nav-logo" aria-label="HOPE by Fatima — Home">
+        <img src="assets/logo.png" alt="HOPE by Fatima" class="logo-img" />
+      </a>
+
+      <!-- Right nav links -->
+      <ul class="nav-links nav-links--right" role="list">
+        <li><a href="contact.html">Contact</a></li>
+        <li>
+          <button class="icon-btn" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </li>
+        <li>
+          <a href="#" class="icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="icon-btn cart-icon" aria-label="Shopping bag (0 items)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="cart-count" aria-live="polite">0</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile menu toggle -->
+      <button class="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <button class="mobile-menu-close" aria-label="Close menu">✕</button>
+      <ul role="list">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         HERO SECTION
+    ══════════════════════════════════════════ -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__media">
+        <!-- Replace with an editorial image or video -->
+        <div class="hero__placeholder" aria-hidden="true"></div>
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">New Collection — 2025</p>
+        <h1 class="hero__headline reveal reveal--delay-1">Wear<br/>Hope</h1>
+        <p class="hero__subheadline reveal reveal--delay-2">
+          A celebration of Gulf elegance,<br/>Moroccan craftsmanship,<br/>and timeless femininity.
+        </p>
+        <div class="hero__actions reveal reveal--delay-3">
+          <a href="shop.html" class="btn btn--primary">Shop Collection</a>
+          <a href="about.html" class="btn btn--ghost">Discover Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span></span>
+        <p>Scroll</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BRAND STORY SECTION
+    ══════════════════════════════════════════ -->
+    <section class="brand-story section" aria-labelledby="brand-story-heading">
+      <div class="container container--narrow">
+        <div class="brand-story__inner">
+          <div class="brand-story__label reveal">Our Story</div>
+          <h2 class="brand-story__heading reveal reveal--delay-1" id="brand-story-heading">
+            Born from Hope.<br/>
+            Rooted in Identity.
+          </h2>
+          <div class="brand-story__body reveal reveal--delay-2">
+            <p>
+              HOPE by Fatima was born from a deeply personal journey — a belief that clothing
+              can carry meaning beyond fabric and thread. Inspired by the sweeping elegance of
+              Gulf attire and the meticulous artistry of Moroccan craftsmanship, each piece is
+              conceived as a quiet act of resilience.
+            </p>
+            <p>
+              We create for women who carry beauty with intention. Women who find strength in
+              softness, identity in tradition, and renewal in every new morning.
+            </p>
+          </div>
+          <a href="about.html" class="link-arrow reveal reveal--delay-3">
+            Read Our Full Story
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         CRAFTSMANSHIP PILLARS
+    ══════════════════════════════════════════ -->
+    <section class="craftsmanship section" aria-labelledby="craft-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label reveal">The Art of HOPE</p>
+          <h2 class="section-title reveal reveal--delay-1" id="craft-heading">
+            Three Pillars of Craft
+          </h2>
+        </div>
+
+        <div class="craft-grid">
+
+          <article class="craft-card reveal">
+            <div class="craft-card__number" aria-hidden="true">01</div>
+            <div class="craft-card__media craft-card__media--makhour"></div>
+            <div class="craft-card__content">
+              <h3 class="craft-card__title">Makhour</h3>
+              <p class="craft-card__subtitle">Flowing Gulf Elegance</p>
+              <p class="craft-card__body">
+                The Makhour is the soul of Gulf femininity — fluid, graceful, and commanding
+                in its quiet presence. We honour its silhouette with fabrics chosen for how
+                they move, how they breathe, how they feel against skin.
+              </p>
+            </div>
+          </article>
+
+          <article class="craft-card reveal reveal--delay-1">
+            <div class="craft-card__number" aria-hidden="true">02</div>
+            <div class="craft-card__media craft-card__media--dars"></div>
+            <div class="craft-card__content">
+              <h3 class="craft-card__title">Dars</h3>
+              <p class="craft-card__subtitle">Moroccan Tailoring Artistry</p>
+              <p class="craft-card__body">
+                Rooted in centuries of Moroccan atelier tradition, the Dars represents our
+                dedication to structure and precision. Every seam is a decision; every dart
+                a statement of intent. Tailoring as an act of love.
+              </p>
+            </div>
+          </article>
+
+          <article class="craft-card reveal reveal--delay-2">
+            <div class="craft-card__number" aria-hidden="true">03</div>
+            <div class="craft-card__media craft-card__media--mlaqiya"></div>
+            <div class="craft-card__content">
+              <h3 class="craft-card__title">Mlaqiya</h3>
+              <p class="craft-card__subtitle">The Finishing Touch</p>
+              <p class="craft-card__body">
+                Mlaqiya is the final whisper — the embroidery, the lining, the hidden detail
+                that no one sees but everyone feels. It transforms a garment into a masterpiece.
+                This is where craft becomes art.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FEATURED COLLECTION
+    ══════════════════════════════════════════ -->
+    <section class="featured-collection section" aria-labelledby="collection-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label reveal">New Arrivals</p>
+          <h2 class="section-title reveal reveal--delay-1" id="collection-heading">
+            The Current Collection
+          </h2>
+        </div>
+
+        <div class="product-grid">
+
+          <article class="product-card reveal">
+            <a href="product.html" class="product-card__media-link" tabindex="-1" aria-hidden="true">
+              <div class="product-card__media product-card__media--1">
+                <div class="product-card__badge">New</div>
+              </div>
+            </a>
+            <div class="product-card__content">
+              <p class="product-card__category">Makhour Collection</p>
+              <h3 class="product-card__name"><a href="product.html">Al Noor Abaya</a></h3>
+              <p class="product-card__story">Draped in possibility, finished in light.</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">AED 2,400</p>
+                <button class="btn btn--wishlist" aria-label="Add Al Noor Abaya to wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal reveal--delay-1">
+            <a href="product.html" class="product-card__media-link" tabindex="-1" aria-hidden="true">
+              <div class="product-card__media product-card__media--2">
+              </div>
+            </a>
+            <div class="product-card__content">
+              <p class="product-card__category">Dars Collection</p>
+              <h3 class="product-card__name"><a href="product.html">Bayt Al Ward Kaftan</a></h3>
+              <p class="product-card__story">Where Moroccan artistry meets timeless grace.</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">AED 3,100</p>
+                <button class="btn btn--wishlist" aria-label="Add Bayt Al Ward Kaftan to wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal reveal--delay-2">
+            <a href="product.html" class="product-card__media-link" tabindex="-1" aria-hidden="true">
+              <div class="product-card__media product-card__media--3">
+                <div class="product-card__badge product-card__badge--limited">Limited</div>
+              </div>
+            </a>
+            <div class="product-card__content">
+              <p class="product-card__category">Mlaqiya Collection</p>
+              <h3 class="product-card__name"><a href="product.html">Zahr Evening Gown</a></h3>
+              <p class="product-card__story">Every stitch, a quiet declaration of beauty.</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">AED 4,800</p>
+                <button class="btn btn--wishlist" aria-label="Add Zahr Evening Gown to wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal reveal--delay-3">
+            <a href="product.html" class="product-card__media-link" tabindex="-1" aria-hidden="true">
+              <div class="product-card__media product-card__media--4">
+              </div>
+            </a>
+            <div class="product-card__content">
+              <p class="product-card__category">Dars Collection</p>
+              <h3 class="product-card__name"><a href="product.html">Layla Bisht Coat</a></h3>
+              <p class="product-card__story">Architectural softness for the modern woman.</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">AED 2,950</p>
+                <button class="btn btn--wishlist" aria-label="Add Layla Bisht Coat to wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="collection-cta reveal">
+          <a href="shop.html" class="btn btn--outline">View All Pieces</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         EDITORIAL BANNER — Full Width
+    ══════════════════════════════════════════ -->
+    <section class="editorial-banner" aria-label="Brand editorial">
+      <div class="editorial-banner__media"></div>
+      <div class="editorial-banner__overlay"></div>
+      <div class="editorial-banner__content">
+        <blockquote>
+          <p class="editorial-banner__quote reveal">
+            "Every Detail Tells<br/>Part of the Story."
+          </p>
+          <footer class="editorial-banner__attr reveal reveal--delay-1">— HOPE by Fatima</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         THE ART OF DETAIL
+    ══════════════════════════════════════════ -->
+    <section class="detail-section section" aria-labelledby="detail-heading">
+      <div class="container">
+        <div class="detail-section__inner">
+
+          <div class="detail-section__text">
+            <p class="section-label reveal">Our Craft</p>
+            <h2 class="section-title reveal reveal--delay-1" id="detail-heading">
+              Every Detail Tells<br/>Part of the Story
+            </h2>
+            <p class="detail-section__body reveal reveal--delay-2">
+              We select fabrics for how they catch the light. We choose embroidery thread
+              by the weight of its shimmer. We finish every interior as carefully as every
+              exterior — because a garment that feels extraordinary is a garment that is worn
+              with confidence.
+            </p>
+            <ul class="detail-list reveal reveal--delay-3" role="list">
+              <li>
+                <span class="detail-list__icon" aria-hidden="true">✦</span>
+                <span>Hand-selected luxury fabrics</span>
+              </li>
+              <li>
+                <span class="detail-list__icon" aria-hidden="true">✦</span>
+                <span>Traditional Moroccan embroidery</span>
+              </li>
+              <li>
+                <span class="detail-list__icon" aria-hidden="true">✦</span>
+                <span>Finished interior linings</span>
+              </li>
+              <li>
+                <span class="detail-list__icon" aria-hidden="true">✦</span>
+                <span>Signature HOPE packaging</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="detail-section__media reveal reveal--delay-1">
+            <div class="detail-grid">
+              <div class="detail-grid__item detail-grid__item--1"></div>
+              <div class="detail-grid__item detail-grid__item--2"></div>
+              <div class="detail-grid__item detail-grid__item--3"></div>
+              <div class="detail-grid__item detail-grid__item--4"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FOUNDER SECTION
+    ══════════════════════════════════════════ -->
+    <section class="founder-section section" aria-labelledby="founder-heading">
+      <div class="container">
+        <div class="founder-section__inner">
+
+          <div class="founder-section__media reveal">
+            <div class="founder-section__portrait"></div>
+            <div class="founder-section__ornament" aria-hidden="true">♓︎</div>
+          </div>
+
+          <div class="founder-section__content">
+            <p class="section-label reveal">From Fatima</p>
+            <h2 class="section-title reveal reveal--delay-1" id="founder-heading">
+              A Letter<br/>from the Founder
+            </h2>
+            <div class="founder-section__letter reveal reveal--delay-2">
+              <p>
+                I created HOPE because I believe that what we wear is never just clothing.
+                It is identity. It is memory. It is the quiet way we tell the world who we are
+                before we say a single word.
+              </p>
+              <p>
+                Growing up between cultures — the grandeur of Gulf tradition and the intimate
+                artistry of Morocco — I learned that beauty lives in the space where two worlds
+                meet with respect for each other.
+              </p>
+              <p>
+                Every piece in this collection is made with intention, with love, and with hope
+                — for the women who will wear them, and for the stories they will carry.
+              </p>
+            </div>
+            <p class="founder-section__signature reveal reveal--delay-3">
+              Fatima
+              <span class="founder-section__title">Founder, HOPE by Fatima</span>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         INSTAGRAM GALLERY
+    ══════════════════════════════════════════ -->
+    <section class="instagram-section section" aria-labelledby="instagram-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label reveal">Follow the Journey</p>
+          <h2 class="section-title reveal reveal--delay-1" id="instagram-heading">
+            @hopebyfatima
+          </h2>
+        </div>
+      </div>
+
+      <div class="instagram-grid" aria-label="Instagram feed">
+        <a href="#" class="instagram-grid__item instagram-grid__item--1" aria-label="View on Instagram" target="_blank" rel="noopener noreferrer">
+          <div class="instagram-grid__overlay">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+        </a>
+        <a href="#" class="instagram-grid__item instagram-grid__item--2" aria-label="View on Instagram" target="_blank" rel="noopener noreferrer">
+          <div class="instagram-grid__overlay">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+        </a>
+        <a href="#" class="instagram-grid__item instagram-grid__item--3" aria-label="View on Instagram" target="_blank" rel="noopener noreferrer">
+          <div class="instagram-grid__overlay">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+        </a>
+        <a href="#" class="instagram-grid__item instagram-grid__item--4" aria-label="View on Instagram" target="_blank" rel="noopener noreferrer">
+          <div class="instagram-grid__overlay">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+        </a>
+        <a href="#" class="instagram-grid__item instagram-grid__item--5" aria-label="View on Instagram" target="_blank" rel="noopener noreferrer">
+          <div class="instagram-grid__overlay">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+        </a>
+        <a href="#" class="instagram-grid__item instagram-grid__item--6" aria-label="View on Instagram" target="_blank" rel="noopener noreferrer">
+          <div class="instagram-grid__overlay">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         NEWSLETTER
+    ══════════════════════════════════════════ -->
+    <section class="newsletter-section" aria-labelledby="newsletter-heading">
+      <div class="container container--narrow">
+        <div class="newsletter-section__inner">
+          <div class="newsletter-section__ornament" aria-hidden="true">♓︎</div>
+          <p class="section-label reveal">Stay Connected</p>
+          <h2 class="newsletter-section__heading reveal reveal--delay-1" id="newsletter-heading">
+            Join the Journey
+          </h2>
+          <p class="newsletter-section__body reveal reveal--delay-2">
+            Be the first to receive new collections, exclusive stories, and invitations
+            to special HOPE moments — sent only when there is something truly worth sharing.
+          </p>
+          <form class="newsletter-form reveal reveal--delay-3" action="#" method="post" aria-label="Newsletter signup">
+            <div class="newsletter-form__group">
+              <label for="newsletter-email" class="visually-hidden">Your email address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Your email address"
+                required
+                autocomplete="email"
+              />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="newsletter-form__notice">
+              No spam, ever. Unsubscribe at any time. View our
+              <a href="privacy.html">Privacy Policy</a>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="HOPE by Fatima — Home">
+            <img src="assets/logo.png" alt="HOPE by Fatima" class="footer-logo" />
+          </a>
+          <p class="footer-tagline">Every Detail Tells Part of the Story. ♓︎</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.26-5.32 1.26-5.32s-.32-.64-.32-1.59c0-1.49.86-2.6 1.94-2.6.91 0 1.36.68 1.36 1.5 0 .92-.58 2.29-.89 3.56-.25 1.07.53 1.93 1.58 1.93 1.9 0 3.18-2.44 3.18-5.34 0-2.2-1.49-3.84-4.19-3.84-3.05 0-4.93 2.28-4.93 4.81 0 .87.26 1.48.66 1.95.18.22.21.31.14.56-.05.18-.16.62-.2.79-.07.26-.27.35-.5.25-1.4-.57-2.04-2.1-2.04-3.81 0-2.83 2.39-6.21 7.13-6.21 3.81 0 6.32 2.76 6.32 5.73 0 3.91-2.17 6.85-5.35 6.85-1.07 0-2.08-.58-2.42-1.23l-.66 2.57c-.2.77-.74 1.73-1.11 2.32.84.26 1.73.4 2.65.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-nav__col">
+            <h3 class="footer-nav__heading">Shop</h3>
+            <ul role="list">
+              <li><a href="collections.html">All Collections</a></li>
+              <li><a href="shop.html?filter=makhour">Makhour</a></li>
+              <li><a href="shop.html?filter=dars">Dars</a></li>
+              <li><a href="shop.html?filter=mlaqiya">Mlaqiya</a></li>
+              <li><a href="shop.html?filter=new">New Arrivals</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__col">
+            <h3 class="footer-nav__heading">Brand</h3>
+            <ul role="list">
+              <li><a href="about.html">Our Story</a></li>
+              <li><a href="about.html#craftsmanship">Craftsmanship</a></li>
+              <li><a href="about.html#founder">The Founder</a></li>
+              <li><a href="about.html#values">Our Values</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__col">
+            <h3 class="footer-nav__heading">Support</h3>
+            <ul role="list">
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="shipping.html">Shipping & Returns</a></li>
+              <li><a href="size-guide.html">Size Guide</a></li>
+              <li><a href="care.html">Garment Care</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">
+          © 2025 HOPE by Fatima. All rights reserved.
+        </p>
+        <nav class="footer-bottom__legal" aria-label="Legal navigation">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="cookies.html">Cookie Policy</a>
+        </nav>
+        <div class="footer-bottom__payment" aria-label="Accepted payment methods">
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Apple Pay</span>
+          <span class="payment-badge">Tabby</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

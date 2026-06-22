@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — HOPE by Fatima</title>
+  <meta name="description" content="The HOPE by Fatima collections — Makhour, Dars, and Mlaqiya. Three pillars of craft, one brand philosophy." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <style>
+    .collections-page { padding-top: calc(120px + var(--space-12)); background: var(--color-white); }
+    .collections-header { text-align: center; margin-bottom: clamp(var(--space-12), 8vw, var(--space-20)); }
+    .collections-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+    .collection-tile { position: relative; overflow: hidden; aspect-ratio: 3/4; display: block; }
+    .collection-tile__bg { position: absolute; inset: 0; transition: transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .collection-tile:hover .collection-tile__bg { transform: scale(1.04); }
+    .collection-tile--makhour .collection-tile__bg { background: linear-gradient(160deg,#343D5E,#6E256A); }
+    .collection-tile--dars .collection-tile__bg { background: linear-gradient(160deg,#6E256A,#E0B7D6); }
+    .collection-tile--mlaqiya .collection-tile__bg { background: linear-gradient(160deg,#F2AB91,#6E256A); }
+    .collection-tile__overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(35,31,32,0.7) 0%, transparent 60%); }
+    .collection-tile__content { position: absolute; bottom: 0; left: 0; right: 0; padding: clamp(var(--space-6),4vw,var(--space-10)); }
+    .collection-tile__label { font-family:var(--font-body); font-size:var(--text-xs); letter-spacing:0.3em; text-transform:uppercase; color:rgba(255,255,255,0.65); margin-bottom:var(--space-2); }
+    .collection-tile__name { font-family:var(--font-display); font-size:clamp(2rem,4vw,3.5rem); font-weight:400; color:var(--color-white); line-height:1; margin-bottom:var(--space-3); }
+    .collection-tile__desc { font-size:var(--text-sm); color:rgba(255,255,255,0.75); line-height:1.6; max-width:260px; }
+    .collection-tile__cta { display:inline-flex; align-items:center; gap:var(--space-2); margin-top:var(--space-4); font-family:var(--font-body); font-size:var(--text-xs); letter-spacing:0.2em; text-transform:uppercase; color:var(--color-white); border-bottom:1px solid rgba(255,255,255,0.4); padding-bottom:2px; transition:border-color 0.3s; }
+    .collection-tile:hover .collection-tile__cta { border-color:var(--color-white); }
+    @media(max-width:900px) { .collections-grid { grid-template-columns:1fr; max-width:480px; margin-inline:auto; } }
+  </style>
+</head>
+<body>
+  <div class="announcement-bar"><p>Complimentary shipping on orders over 500 AED &nbsp;·&nbsp; New Collection Available Now</p></div>
+  <header class="site-header" id="site-header">
+    <nav class="nav-container">
+      <ul class="nav-links nav-links--left" role="list">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collections.html" aria-current="page">Collections</a></li>
+        <li><a href="about.html">Our Story</a></li>
+      </ul>
+      <a href="index.html" class="nav-logo"><img src="assets/logo.png" alt="HOPE by Fatima" class="logo-img" /></a>
+      <ul class="nav-links nav-links--right" role="list">
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#" class="icon-btn cart-icon" aria-label="Shopping bag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count"></span></a></li>
+      </ul>
+      <button class="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <button class="mobile-menu-close" aria-label="Close menu">✕</button>
+      <ul role="list"><li><a href="shop.html">Shop</a></li><li><a href="collections.html">Collections</a></li><li><a href="about.html">Our Story</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="collections-page section">
+      <div class="container">
+        <div class="collections-header">
+          <p class="section-label reveal">Our Collections</p>
+          <h1 class="section-title reveal reveal--delay-1">Three Pillars of Craft</h1>
+          <p class="reveal reveal--delay-2" style="color:var(--color-text-muted);margin-top:var(--space-4);font-size:var(--text-md);max-width:480px;margin-inline:auto">
+            Every collection is rooted in a distinct artisan tradition. Together, they tell the full story of HOPE.
+          </p>
+        </div>
+      </div>
+
+      <div class="collections-grid">
+
+        <a href="shop.html?filter=makhour" class="collection-tile collection-tile--makhour reveal">
+          <div class="collection-tile__bg"></div>
+          <div class="collection-tile__overlay"></div>
+          <div class="collection-tile__content">
+            <p class="collection-tile__label">Collection 01</p>
+            <h2 class="collection-tile__name">Makhour</h2>
+            <p class="collection-tile__desc">Flowing Gulf elegance — silhouettes that move as the woman moves.</p>
+            <span class="collection-tile__cta">
+              Explore Makhour
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="shop.html?filter=dars" class="collection-tile collection-tile--dars reveal reveal--delay-1">
+          <div class="collection-tile__bg"></div>
+          <div class="collection-tile__overlay"></div>
+          <div class="collection-tile__content">
+            <p class="collection-tile__label">Collection 02</p>
+            <h2 class="collection-tile__name">Dars</h2>
+            <p class="collection-tile__desc">Moroccan tailoring artistry — structure and precision as a form of love.</p>
+            <span class="collection-tile__cta">
+              Explore Dars
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="shop.html?filter=mlaqiya" class="collection-tile collection-tile--mlaqiya reveal reveal--delay-2">
+          <div class="collection-tile__bg"></div>
+          <div class="collection-tile__overlay"></div>
+          <div class="collection-tile__content">
+            <p class="collection-tile__label">Collection 03</p>
+            <h2 class="collection-tile__name">Mlaqiya</h2>
+            <p class="collection-tile__desc">The finishing touch — where craft becomes art and a garment becomes a masterpiece.</p>
+            <span class="collection-tile__cta">
+              Explore Mlaqiya
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html"><img src="assets/logo.png" alt="HOPE by Fatima" class="footer-logo" /></a>
+          <p class="footer-tagline">Every Detail Tells Part of the Story. ♓︎</p>
+        </div>
+        <nav class="footer-nav">
+          <div class="footer-nav__col"><h3 class="footer-nav__heading">Shop</h3><ul role="list"><li><a href="shop.html">All Pieces</a></li></ul></div>
+          <div class="footer-nav__col"><h3 class="footer-nav__heading">Brand</h3><ul role="list"><li><a href="about.html">Our Story</a></li></ul></div>
+          <div class="footer-nav__col"><h3 class="footer-nav__heading">Support</h3><ul role="list"><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">© 2025 HOPE by Fatima. All rights reserved.</p>
+        <nav class="footer-bottom__legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms & Conditions</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

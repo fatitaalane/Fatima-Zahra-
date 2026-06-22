@@ -1,0 +1,102 @@
+/* ══════════════════════════════════════════
+   HOPE by Fatima — Product Page Styles
+══════════════════════════════════════════ */
+
+/* ── Breadcrumb ──────────────────────────── */
+.breadcrumb {
+  background: var(--color-white);
+  padding-top: 120px; /* header offset */
+  padding-bottom: var(--space-4);
+}
+
+.breadcrumb ol {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.breadcrumb li {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb a {
+  color: var(--color-text-muted);
+  transition: color var(--duration-fast);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-plum);
+}
+
+.breadcrumb [aria-current="page"] {
+  color: var(--color-charcoal);
+}
+
+/* ── Product Page Overrides ──────────────── */
+.product-page {
+  padding-top: 0; /* breadcrumb handles it */
+}
+
+/* ── Trust Badges ────────────────────────── */
+.trust-badges {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding: var(--space-5);
+  background: var(--color-ivory);
+}
+
+.trust-badge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+.trust-badge svg {
+  flex-shrink: 0;
+  color: var(--color-plum);
+}
+
+/* ── Size Table ──────────────────────────── */
+.size-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--space-5);
+  font-size: var(--text-sm);
+}
+
+.size-table th {
+  text-align: left;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: var(--text-xs);
+  color: var(--color-charcoal);
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  border-bottom: 1.5px solid var(--color-border);
+}
+
+.size-table td {
+  padding: var(--space-3);
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.size-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Responsive ──────────────────────────── */
+@media (max-width: 900px) {
+  .breadcrumb {
+    padding-top: 100px;
+  }
+}
